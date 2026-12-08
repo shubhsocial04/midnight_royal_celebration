@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "title": "Aaradhya & Vivaan | The Midnight Royal Celebration",
+    "description": "With joy in our hearts, we invite you to the wedding of Aaradhya and Vivaan on 18 February 2027 in Udaipur."
+  },
+  "themeName": "The Midnight Royal Celebration",
+  "couple": {
+    "order": "bride-first",
+    "initials": { "bride": "A", "groom": "V" },
+    "bride": {
+      "name": "Aaradhya",
+      "fullName": "Aaradhya Sharma",
+      "parents": "Daughter of Mrs. Meenakshi and Mr. Rajeev Sharma",
+      "description": "An architect who sketches old havelis on weekends. Aaradhya believes every good home begins with a courtyard, a pot of chai and people who stay a little longer.",
+      "photo": ""
+    },
+    "groom": {
+      "name": "Vivaan",
+      "fullName": "Vivaan Rathore",
+      "parents": "Son of Mrs. Sunita and Mr. Devendra Rathore",
+      "description": "A software engineer with an old soul and a fondness for ghazals. Vivaan plans everything carefully, except the day he met Aaradhya.",
+      "photo": ""
+    }
+  },
+  "wedding": {
+    "dateTime": "2027-02-18T19:30:00+05:30",
+    "city": "Udaipur, Rajasthan"
+  },
+  "messages": {
+    "gate": "You are cordially invited",
+    "blessing": "ॐ श्री गणेशाय नमः",
+    "invitation": "Together with our families, we request the honour of your presence as we begin our life together.",
+    "countdownTitle": "Until the sacred vows",
+    "countdownDone": "The vows are taken. Thank you for blessing the beginning of our forever.",
+    "storyTitle": "An Eternal Promise of Love",
+    "storyIntro": "Two families, two journeys and one quiet certainty: some meetings are written long before they happen.",
+    "storyQuote": "In you, I found the calm I did not know I was looking for.",
+    "eventsTitle": "The Royal Wedding Festivities",
+    "eventsIntro": "Three days of rituals, music and celebration. Come for one, stay for all.",
+    "galleryTitle": "Captured Memories",
+    "galleryIntro": "Little moments we would like to keep forever.",
+    "venueTitle": "Where Our Forever Begins",
+    "rsvpTitle": "Join Our Celebration",
+    "thankYouTitle": "With heartfelt gratitude",
+    "thankYou": "Your love and blessings are the most precious gift we could receive. We cannot wait to celebrate with you."
+  },
+  "music": {
+    "url": "",
+    "volume": 0.5
+  },
+  "images": {
+    "hero": "",
+    "venue": ""
+  },
+  "gallery": [
+    { "src": "", "art": "palace",   "caption": "Evening by the palace", "alt": "Palace reflected in a lake at night" },
+    { "src": "", "art": "rings",    "caption": "The promise",           "alt": "Two interlinked wedding rings" },
+    { "src": "", "art": "marigold", "caption": "Marigold mornings",     "alt": "Hanging marigold garlands" },
+    { "src": "", "art": "mehendi",  "caption": "Henna stories",         "alt": "Mehendi mandala pattern" },
+    { "src": "", "art": "diyas",    "caption": "A thousand lights",     "alt": "Rows of lit oil lamps" },
+    { "src": "", "art": "corridor", "caption": "Through the arches",    "alt": "Corridor of palace arches" },
+    { "src": "", "art": "lotus",    "caption": "Still waters",          "alt": "Lotus flowers on a pond" },
+    { "src": "", "art": "mandap",   "caption": "The sacred mandap",     "alt": "Decorated wedding mandap" }
+  ],
+  "events": [
+    {
+      "name": "Engagement Ceremony",
+      "date": "2027-02-16",
+      "time": "6:00 PM onwards",
+      "venue": "The Pearl Courtyard",
+      "description": "Rings are exchanged as both families come together for the first celebration.",
+      "icon": "rings",
+      "accent": "#C9A96E",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan"
+    },
+    {
+      "name": "Haldi Ceremony",
+      "date": "2027-02-17",
+      "time": "10:00 AM",
+      "venue": "Marigold Terrace",
+      "description": "Turmeric, laughter and blessings. Wear something yellow that you do not mind staining.",
+      "icon": "haldi",
+      "accent": "#E0A526",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan"
+    },
+    {
+      "name": "Mehendi Celebration",
+      "date": "2027-02-17",
+      "time": "2:00 PM",
+      "venue": "The Garden Pavilion",
+      "description": "An unhurried afternoon of henna, folk songs and sweet conversations.",
+      "icon": "mehendi",
+      "accent": "#7C9473",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan"
+    },
+    {
+      "name": "Sangeet Night",
+      "date": "2027-02-17",
+      "time": "7:30 PM",
+      "venue": "Sheesh Mahal Ballroom",
+      "description": "Family performances, dhol beats and a dance floor that stays open late.",
+      "icon": "sangeet",
+      "accent": "#A4557A",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan"
+    },
+    {
+      "name": "Wedding Ceremony",
+      "date": "2027-02-18",
+      "time": "7:30 PM",
+      "venue": "Lakeside Mandap",
+      "description": "The pheras by the sacred fire, under the evening sky.",
+      "icon": "wedding",
+      "accent": "#B5473C",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan"
+    },
+    {
+      "name": "Reception",
+      "date": "2027-02-19",
+      "time": "8:00 PM",
+      "venue": "The Durbar Lawns",
+      "description": "Dinner and good wishes with the newly married couple.",
+      "icon": "reception",
+      "accent": "#5D7FA8",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan"
+    }
+  ],
+  "venue": {
+    "name": "The Rajmahal Lake Palace",
+    "address": "Lake Road, Near Sunset Ghat, Udaipur, Rajasthan 313001",
+    "welcome": "Our home for three days. Arrive early, watch the sun set over the water and let us look after you.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Udaipur+Rajasthan",
+    "embedUrl": ""
+  },
+  "rsvp": {
+    "deadline": "2027-01-31",
+    "intro": "Kindly let us know if you will be joining us.",
+    "mode": "sheet",
+    "whatsappNumber": "",
+    "endpoint": "",
+    "maxGuests": 6
+  },
+  "theme": {
+    "navy": "#14243A",
+    "midnight": "#0B1728",
+    "gold": "#C9A96E",
+    "ivory": "#F5EBDD",
+    "beige": "#D9C6A5",
+    "mutedGold": "#A88954"
+  },
+  "typography": {
+    "heading": "Cormorant Garamond",
+    "royal": "Cinzel",
+    "body": "Montserrat",
+    "script": "Great Vibes"
+  }
+}
